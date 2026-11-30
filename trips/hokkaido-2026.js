@@ -28,7 +28,7 @@ window.TRIP = {
   range: "2026/11/30（一）– 12/08（二）",
   mode: "Day 1 鐵路直達函館 → Day 3–6 自駕縱走 → Day 6–9 札幌定點鐵路遊",
   travelers: 2,
-  updated: "2026-11-29（第九次修訂：天氣預報更新到 11/29；Day 5 夜駕改成「早上試路＋中午看預報」兩關判斷，加黑冰提醒）",
+  updated: "2026-11-30（第十次修訂：Day 2 女子修道院改去函館市熱帶植物園；函館山纜車冬季末班上行更正為 20:30）",
   start: "2026-11-30", end: "2026-12-08",   // 倒數、標示「今天」用（ISO 日期）
   weatherAsOf: "氣象廳週間預報＋Open-Meteo 模式，11/29 14:20 抓取",   // 顯示在每天天氣標籤後面；更新預報時一起改
   rate: { JPY: 0.21 },                      // 1 日圓換多少台幣，費用表換算用；出發前改成當時匯率
@@ -64,7 +64,7 @@ window.TRIP = {
     {
       n: 2, date: "12/01", weekday: "二", place: "函館", leg: "city", sun: { rise: "06:40", set: "16:05" }, weather: [{ place: "函館", sky: "陰一時雨・強風", hi: 13, lo: 6, pop: 70 }],
       title: "函館一日：朝市、元町、五稜星の夢、大黑屋、百萬夜景",
-      transport: "市電＋自駕。上午市電遊元町、灣區，13:30 ORIX 函館駅前店取車，下午開修道院、五稜郭，晚餐後停回 JR Inn 再搭市電上函館山",
+      transport: "市電＋自駕。上午市電遊元町、灣區，13:30 ORIX 函館駅前店取車，下午開熱帶植物園（猴子泡溫泉）、五稜郭，晚餐後停回 JR Inn 再搭市電上函館山",
       items: [
         { time: "08:00", kind: "eat",  text: "函館朝市海鮮丼（飯店樓下步行 1 分）。冬季常無活烏賊，別抱太大期待", url: "https://maps.google.com/?cid=17926985682041659219" },
         { time: "09:30", kind: "move", mode: "rail", from: "函館駅前", to: "十字街", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=41.7723471,140.7278306&destination=41.7643973,140.7194843&travelmode=transit", via: "函館市電 ② 或 ⑤", dur: "5 分",
@@ -85,12 +85,12 @@ window.TRIP = {
           alight: "報 Tabirai 預約號碼 101865169，刷信用卡付 ¥75,993（RAP、ETC 卡已含在內，不用再加）。櫃台只要辦 HEP 5 日版 ¥9,600（12/1–12/5）。核對雪胎、4WD、還車據點「札幌駅前店 12/5 16:30」。拍一圈車身照片，三個箱子直接放後車廂",
           ticket: "已訂（Tabirai 預約號碼 101865169，2026/10/28）。ORIX CX-5 同等級（RD）禁菸、4WD、雪胎，12/1 13:30 函館駅前店取 → 12/5 16:30 札幌駅前店還，共 99 小時（超時每小時 ¥1,320）。車資 ¥50,143＋異地還車 ¥22,000＋RAP 安心方案 ¥3,300＋ETC 卡 ¥550＝¥75,993，含免責補償與導航，現場刷卡", booked: true,
           url: "https://maps.google.com/?cid=445570023415382660" },
-        { time: "13:30", kind: "move", mode: "drive", from: "ORIX 函館駅前店", to: "特拉普派女子修道院", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=41.7743147,140.7291618&destination=41.7879845,140.8226181&travelmode=driving", via: "國道 278 → 湯川 → 上湯川町", arr: "14:00", dur: "約 10 公里、25 分",
-          board: "導航設「トラピスチヌ修道院」。第一次上路，站前先慢慢開熟悉車，出市區路就寬了",
-          alight: "修道院前有免費停車場，停好走上坡 3 分到前庭",
-          note: "函館初雪平年 11/1，12 月初市區幾乎沒積雪，多是濕路面或薄冰，是最輕鬆的練車日。先在站前慢慢開，感受一下煞車距離", url: "https://maps.google.com/?cid=14835269583554491768" },
-        { time: "14:00", kind: "see",  text: "特拉普派女子修道院，特濃冰淇淋。內部不開放，前庭、資料室、売店約 40 分就夠，14:45 離開", url: "https://maps.google.com/?cid=14835269583554491768" },
-        { time: "14:45", kind: "move", mode: "drive", from: "女子修道院", to: "五稜郭（Times 五稜郭町第 2 停車場）", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=41.7879845,140.8226181&destination=41.792433,140.7525145&travelmode=driving", via: "產業道路 → 行啓通", arr: "15:10", dur: "約 8 公里、20 分",
+        { time: "13:30", kind: "move", mode: "drive", from: "ORIX 函館駅前店", to: "函館市熱帶植物園", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=41.7743147,140.7291618&destination=%E5%87%BD%E9%A4%A8%E5%B8%82%E7%86%B1%E5%B8%AF%E6%A4%8D%E7%89%A9%E5%9C%92&travelmode=driving", via: "國道 278 → 湯川（漁火通沿海）", arr: "13:55", dur: "約 7 公里、20 分",
+          board: "導航設「函館市熱帯植物園」（湯川町 3-1-15）。第一次上路，站前先慢慢開熟悉車，出市區路就寬了",
+          alight: "植物園有免費停車場（124 格），停好就是入口",
+          note: "函館初雪平年 11/1，12 月初市區幾乎沒積雪，多是濕路面或薄冰，是最輕鬆的練車日。先在站前慢慢開，感受一下煞車距離", url: "https://www.google.com/maps/search/?api=1&query=%E5%87%BD%E9%A4%A8%E5%B8%82%E7%86%B1%E5%B8%AF%E6%A4%8D%E7%89%A9%E5%9C%92" },
+        { time: "14:00", kind: "see",  text: "函館市熱帶植物園：溫室熱帶植物，加上戶外猴山的「泡溫泉的日本獼猴」（往年 12/1 開始泡，剛好是今天）。冬季 09:30–16:30，門票 ¥300／人，約 40 分就夠，14:45 離開", url: "https://www.google.com/maps/search/?api=1&query=%E5%87%BD%E9%A4%A8%E5%B8%82%E7%86%B1%E5%B8%AF%E6%A4%8D%E7%89%A9%E5%9C%92" },
+        { time: "14:45", kind: "move", mode: "drive", from: "熱帶植物園", to: "五稜郭（Times 五稜郭町第 2 停車場）", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=%E5%87%BD%E9%A4%A8%E5%B8%82%E7%86%B1%E5%B8%AF%E6%A4%8D%E7%89%A9%E5%9C%92&destination=41.792433,140.7525145&travelmode=driving", via: "湯川 → 產業道路 → 行啓通", arr: "15:05", dur: "約 6 公里、20 分",
           board: "導航設「タイムズ五稜郭町第2」（五稜郭町 33，32 格）。24 小時上限 ¥700，一路停到晚餐後不用移車",
           alight: "停好走 5 分到五稜郭塔。客滿就改五稜郭觀光停車場（五稜郭町 27-7，97 格，1 小時 ¥200、之後每 30 分 ¥100）",
           fare: "停車 ¥700", url: "https://maps.google.com/?cid=16465083688299179515" },
@@ -108,7 +108,7 @@ window.TRIP = {
           alight: "十字街下車，沿南部坂上坡步行 10 分到函館山纜車山麓站。雪天穿防滑鞋",
           fare: "¥250，刷 Suica",
           note: "⚠️ 19:45 還沒停好車就別搭市電，從飯店直接叫計程車到「函館山ロープウェイ山麓駅」，約 10 分、¥1,200 上下", url: "https://maps.google.com/?cid=15083036617362647245", boardUrl: "https://maps.google.com/?cid=6191852876028320157" },
-        { time: "20:15", kind: "lit",  text: "函館山纜車上山看百萬夜景，20:15–21:00。往復 ¥1,800／人，IC 卡可付。末班上行 20:50、末班下行 21:00，約 20:00 到山麓站，有 50 分緩衝；山頂約 40 分只看景拍照，20:00 後人潮已散比較好拍", url: "https://maps.google.com/?cid=16087826284728213081" },
+        { time: "20:15", kind: "lit",  text: "函館山纜車上山看百萬夜景，20:15–21:00。往復 ¥1,800／人，IC 卡可付。冬季（10/1–4/19）末班上行 20:30、末班下行 21:00（官網），約 20:00 到山麓站，只有 30 分緩衝，20:30 前一定要搭上；山頂約 40 分只看景拍照，20:00 後人潮已散比較好拍", url: "https://maps.google.com/?cid=16087826284728213081" },
         { time: "21:05", kind: "move", mode: "walk", from: "函館山纜車 山麓站", to: "金森紅磚倉庫前", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=41.7609019,140.7142673&destination=41.7664927,140.7163777&travelmode=walking", via: "下坡走十字街到灣區", arr: "21:15", dur: "約 10 分" },
         { time: "21:15", kind: "lit",  text: "はこだてクリスマスファンタジー：赤レンガ倉庫前海上的大聖誕樹，點燈到 22:00（12/1 是開幕首日）。看到 21:45 就走", url: "https://maps.google.com/?cid=1042983134241268216" },
         { time: "21:45", kind: "move", mode: "walk", from: "金森紅磚倉庫", to: "JR Inn 函館", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=41.7664927,140.7163777&destination=41.7737848,140.7256675&travelmode=walking", via: "沿海岸步行，或十字街搭市電到函館駅前", arr: "22:00", dur: "約 15 分" },
