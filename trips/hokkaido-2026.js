@@ -28,7 +28,7 @@ window.TRIP = {
   range: "2026/11/30（一）– 12/08（二）",
   mode: "Day 1 鐵路直達函館 → Day 3–6 自駕縱走 → Day 6–9 札幌定點鐵路遊",
   travelers: 2,
-  updated: "2026-11-30（第十三次修訂：Day 2 纜車強風備案改成直接去金森倉庫；Day 2–9 天氣預報更新到 11/30 晚上）",
+  updated: "2026-11-30（第十四次修訂：Day 3 加真狩村羊蹄山大道（佐々木商店前），午餐改筒倉展望台；Day 2 纜車強風備案；Day 2–9 天氣更新）",
   start: "2026-11-30", end: "2026-12-08",   // 倒數、標示「今天」用（ISO 日期）
   weatherAsOf: "氣象廳預報（11/30 17:00 發布，12/1–12/7）＋Open-Meteo 模式（12/8 與山區氣溫），11/30 21:35 抓取",   // 顯示在每天天氣標籤後面；更新預報時一起改
   rate: { JPY: 0.21 },                      // 1 日圓換多少台幣，費用表換算用；出發前改成當時匯率
@@ -119,8 +119,8 @@ window.TRIP = {
     },
     {
       n: 3, date: "12/02", weekday: "三", place: "洞爺湖", leg: "drive", sun: { rise: "06:40", set: "16:00" }, weather: [{ place: "函館", sky: "晴時多雲", hi: 7, lo: 1, pop: 30 }, { place: "洞爺湖", sky: "晴時多雲", hi: 4, lo: 1, pop: 20 }],
-      title: "函館出發 → 大沼 → 洞爺湖溫泉",
-      transport: "自駕。08:00 從 JR Inn 停車場出發，大沼繞一圈後上道央道，126 公里高速到洞爺湖",
+      title: "函館出發 → 大沼 → 真狩羊蹄山大道 → 洞爺湖溫泉",
+      transport: "自駕。08:00 從 JR Inn 停車場出發，大沼繞一圈後上道央道，126 公里高速到洞爺湖，午餐筒倉展望台，下午繞去真狩拍羊蹄山，日落前回湖之栖",
       items: [
         { time: "08:00", kind: "move", mode: "drive", from: "JR Inn 函館 停車場", to: "大沼公園", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=41.7737848,140.7256675&destination=41.9810315,140.6697454&travelmode=driving", via: "函館新道（國道 5 號）", arr: "08:45", dur: "約 30 公里、40 分",
           board: "退房前先把行李搬上車，昨天停的位置開出來就是國道 5 號。導航設「大沼公園駅」，上函館新道往北是免費快速路，出市區後就是直路",
@@ -128,15 +128,21 @@ window.TRIP = {
           note: "大沼在內陸比函館多雪，函館新道出市區後若變壓雪路就維持 60 以下", url: "https://maps.google.com/?cid=4875462133006477463" },
         { time: "08:45", kind: "see",  text: "大沼國定公園漫步駒岳火山湖景，走到 10:30 吃糰子", url: "https://maps.google.com/?cid=8656010056954195789" },
         { time: "10:30", kind: "eat",  text: "沼之家大沼糰子", url: "https://maps.google.com/?cid=16289505425784233282" },
-        { time: "11:00", kind: "move", mode: "drive", from: "大沼公園", to: "洞爺湖溫泉街", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=41.9810315,140.6697454&destination=42.5642705,140.8175504&travelmode=driving", via: "大沼公園 IC → 道央道 → 虻田洞爺湖 IC → 國道 37", arr: "13:00", dur: "約 137 公里、1 小時 50 分（IC 到 IC 126 公里），冬季抓 2 小時",
+        { time: "11:00", kind: "move", mode: "drive", from: "大沼公園", to: "筒倉展望台（サイロ展望台）", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=41.9810315,140.6697454&destination=%E3%82%B5%E3%82%A4%E3%83%AD%E5%B1%95%E6%9C%9B%E5%8F%B0&travelmode=driving", via: "大沼公園 IC → 道央道 → 虻田洞爺湖 IC → 國道 230", arr: "13:00", dur: "約 131 公里、1 小時 40 分（IC 到 IC 126 公里），冬季抓 2 小時",
           board: "大沼公園駅開 10 分到大沼公園 IC。上道央道後一路往札幌方向，不用換線",
-          alight: "虻田洞爺湖 IC 下，接國道 37 號往洞爺湖溫泉街約 20 分",
+          alight: "虻田洞爺湖 IC 下，不進溫泉街，接國道 230 往留壽都方向約 15 公里、15 分，展望台在湖西北側高台，有大停車場",
           fare: "ETC ¥3,390；有辦 HEP 就不另收",
-          note: "途中只有八雲 PA、有珠山 SA 能休息上廁所。長萬部一帶冬天常有地吹雪，看到前車煞車燈就減速、開霧燈。洞爺湖在太平洋側雪少，12 月初常只有薄雪", url: "https://maps.google.com/?cid=5814275204008241606" },
-        { time: "13:00", kind: "eat",  text: "洞爺湖溫泉街午餐", url: "https://maps.google.com/?cid=5814275204008241606" },
-        { time: "14:00", kind: "see",  text: "筒倉展望台鳥瞰雪湖全景（在湖西側，先繞這裡再往東到旅館最順）", url: "https://maps.google.com/?cid=17990906157517653143" },
-        { time: "14:30", kind: "see",  text: "可選：昭和新山・有珠山纜車，離湖之栖約 10 分鐘車程", url: "https://maps.google.com/?cid=5645424776014375120" },
-        { time: "15:00", kind: "stay", text: "入住 The Lake Suite 湖之栖，先泡一輪客室露天風呂", url: "https://maps.google.com/?cid=8979470085385224527" },
+          note: "途中只有八雲 PA、有珠山 SA 能休息上廁所。長萬部一帶冬天常有地吹雪，看到前車煞車燈就減速、開霧燈。洞爺湖在太平洋側雪少，12 月初常只有薄雪", url: "https://maps.google.com/?cid=17990906157517653143" },
+        { time: "13:00", kind: "eat",  text: "筒倉展望台 2 樓展望餐廳午餐，邊吃邊鳥瞰洞爺湖、中島、有珠山。冬季 08:30–17:00。13:45 出發往真狩", url: "https://maps.google.com/?cid=17990906157517653143" },
+        { time: "13:45", kind: "move", mode: "drive", from: "筒倉展望台", to: "真狩村 佐々木商店前（羊蹄山大道）", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=%E3%82%B5%E3%82%A4%E3%83%AD%E5%B1%95%E6%9C%9B%E5%8F%B0&destination=42.7630201,140.8021441&travelmode=driving", via: "國道 230 → 道道 97", arr: "14:30", dur: "約 26 公里、冬季抓 40 分",
+          board: "導航設「佐々木商店 真狩」（真狩村 117-87，米店）。國道 230 往留壽都方向，再接道道 97 進真狩市街",
+          alight: "佐々木商店前那條街正對羊蹄山，就是拍照點。米店只是地標，不要停店家停車場；車停到附近道の駅 真狩フラワーセンター（真狩村光 8-3，免費、有廁所）再走過去",
+          note: "拍照站人行道或路邊，不要站到車道中間，市街仍有車輛往來。路肩被雪堆佔掉就別路邊停", url: "https://maps.google.com/?cid=18230454263254153994" },
+        { time: "14:30", kind: "see",  text: "羊蹄山大道：佐々木商店前的直線街道盡頭就是羊蹄山。下午陽光從西南斜照山的南面，15:00 前光線最好。12/2 預報晴時多雲，是整趟最有機會看清楚羊蹄山的一天。15:00 準時離開", url: "https://maps.google.com/?cid=18230454263254153994" },
+        { time: "15:00", kind: "move", mode: "drive", from: "真狩村", to: "The Lake Suite 湖之栖", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=42.7630201,140.8021441&destination=42.565524,140.8331724&travelmode=driving", via: "道道 97 → 國道 230 → 洞爺湖溫泉 → 沿湖東岸到壯瞥", arr: "15:50", dur: "約 38 公里、冬季抓 50 分",
+          board: "原路回國道 230 下到洞爺湖溫泉，再沿湖往東約 2 公里到湖之栖",
+          note: "16:00 日落，15:00 晚出發的話最後一段會天黑。湖邊路面背陽處易結冰，提早減速", url: "https://maps.google.com/?cid=8979470085385224527" },
+        { time: "15:50", kind: "stay", text: "入住 The Lake Suite 湖之栖，先泡一輪客室露天風呂", url: "https://maps.google.com/?cid=8979470085385224527" },
         { time: "16:45", kind: "lit",  text: "開車 5 分鐘回溫泉街，看 17:00 點亮的燈飾隧道（にぎわい広場，免費）與手湯足湯", url: "https://maps.google.com/?cid=9444538823237424256" },
         { time: "18:30", kind: "eat",  text: "回旅館一泊二食會席晚餐", url: "https://maps.google.com/?cid=8979470085385224527" },
         { time: "",      kind: "warn", text: "湖之栖在壯瞥町、離溫泉街約 2 公里，雪地走不到要開車。點燈排在晚餐前，天黑前回旅館就不用再夜間開車" }
