@@ -173,7 +173,8 @@
     .ride .rhead { display: flex; align-items: center; justify-content: space-between; gap: 6px 10px; padding: 8px 12px 4px; flex-wrap: wrap; }
     .ride .route { font-weight: 700; font-size: .96rem; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .ride .route .arrow { color: var(--accent); font-weight: 400; }
-    .ride .via { font-size: .72rem; padding: 1px 8px; border-radius: 999px; white-space: nowrap; background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--accent); font-weight: 500; }
+    .ride .rhead .kindrow { flex-wrap: wrap; min-width: 0; max-width: 100%; gap: 4px 8px; }   /* 手機上 via 太長時讓「路線／目的地」換到下一行，不要被卡片截掉 */
+    .ride .via { font-size: .72rem; padding: 1px 8px; border-radius: 10px; white-space: normal; overflow-wrap: anywhere; background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--accent); font-weight: 500; }
     .ride .rtime { display: flex; align-items: baseline; gap: 8px; padding: 0 12px 8px; font-family: var(--mono); font-size: .78rem; font-variant-numeric: tabular-nums; flex-wrap: wrap; }
     .ride .rtime b { font-size: .98rem; font-weight: 500; color: var(--fg); }
     .ride .rtime .arrow { color: var(--accent); }
@@ -182,7 +183,8 @@
     .ride dt { color: var(--faint); font-size: .7rem; padding-top: 3px; white-space: nowrap; letter-spacing: .04em; }
     .ride dd { margin: 0; }
     .ride dd.hl { color: var(--fg); font-weight: 500; }
-    .ride .rhead .map { margin-left: 0; }
+    .ride .rhead .map { margin-left: 0; padding: 2px 9px; border: 1px solid var(--accent); border-radius: 999px; font-family: var(--sans); font-weight: 500; }
+    .ride .rhead .map:hover { text-decoration: none; background: color-mix(in srgb, var(--accent) 12%, transparent); }
     .ride dd .map { margin-left: 6px; font-weight: 400; }
     .ticket { display: inline-block; font-size: .64rem; padding: 1px 7px; border-radius: 999px; background: var(--warm-soft); color: var(--warm); letter-spacing: .06em; font-weight: 500; }
 
