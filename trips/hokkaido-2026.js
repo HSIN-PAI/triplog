@@ -28,9 +28,9 @@ window.TRIP = {
   range: "2026/11/30（一）– 12/08（二）",
   mode: "Day 1 鐵路直達函館 → Day 3–6 自駕縱走 → Day 6–9 札幌定點鐵路遊",
   travelers: 2,
-  updated: "2026-12-02（第十八次修訂：Day 3 改 09:30 前出發、大沼縮成短版；Day 3–8 戶外項目標上待多久就夠、冷了去哪取暖）",
+  updated: "2026-12-02（第十九次修訂：Day 4–9 天氣更新到 12/2 17:00 預報；Day 4 加當日路況提醒）",
   start: "2026-11-30", end: "2026-12-08",   // 倒數、標示「今天」用（ISO 日期）
-  weatherAsOf: "氣象廳預報（12/1 17:00 發布）＋Open-Meteo 模式（山區與逐時），12/1 深夜抓取",   // 顯示在每天天氣標籤後面；更新預報時一起改
+  weatherAsOf: "氣象廳預報（12/2 17:00 發布）＋Open-Meteo 模式（山區與逐時），12/2 晚間抓取",   // 顯示在每天天氣標籤後面；更新預報時一起改
   rate: { JPY: 0.21 },                      // 1 日圓換多少台幣，費用表換算用；出發前改成當時匯率
 
   days: [
@@ -150,7 +150,7 @@ window.TRIP = {
       ]
     },
     {
-      n: 4, date: "12/03", weekday: "四", place: "富良野", leg: "drive", sun: { rise: "06:35", set: "15:55" }, weather: [{ place: "洞爺湖", sky: "雨（清晨近 0°C）", hi: 7, lo: 0, pop: 80 }, { place: "占冠", sky: "雪（一天約 15 cm）", hi: -2, lo: -5, pop: 80 }, { place: "富良野", sky: "雨夾雪", hi: 1, lo: -3, pop: 80 }],
+      n: 4, date: "12/03", weekday: "四", place: "富良野", leg: "drive", sun: { rise: "06:35", set: "15:55" }, weather: [{ place: "洞爺湖", sky: "雨（清晨 0°C）", hi: 4, lo: 0, pop: 80 }, { place: "占冠", sky: "雪（中午前後最大，約 10–15 cm）", hi: 0, lo: -4, pop: 80 }, { place: "富良野", sky: "雨夾雪到晚上", hi: 2, lo: -1, pop: 70 }],
       title: "洞爺湖 → 富良野",
       transport: "自駕。道央道 → 道東道 → 占冠 IC → 國道 237，約 250 公里、冬季 3.5～4 小時",
       items: [
@@ -159,6 +159,7 @@ window.TRIP = {
           alight: "占冠 IC 下，接國道 237 北上經幾寅、山部到富良野約 1 小時 10 分。Nozo Hotel 在市街，有免費停車場",
           fare: "ETC 約 ¥5,000（虻田洞爺湖→占冠）；有辦 HEP 就不另收",
           note: "⚠️ 全程最有雪的一天。占冠、トマム一帶是道內最冷區，道東道隧道出口常是壓雪路，國道 237 進富良野也是壓雪，時速 70 以下、時間多抓三成。休息點：輪厚 PA、由仁 PA、占冠 PA。前一晚看 tenki.jp 和ドラとら，若道東道因暴雪封閉，改道央道北上到滝川 IC 轉國道 38 往富良野，多繞約 50 公里、多 1 小時", url: "https://maps.google.com/?cid=7805860625234729899" },
+        { time: "",      kind: "warn", text: "12/2 晚預報：整路都有降水。洞爺出發時 0～1°C 毛毛雨，剛上路可能結冰；伊達一帶是雨；苫小牧、千歲轉雪；道東道夕張到占冠 0°C 上下持續下雪，能見度約 1–2 公里；最難的是占冠 IC 到富良野的國道 237，中午前後雪最大（每小時 1–2 公分），陣風 11–14 m/s 會有地吹雪。最晚 09:30 出發，車程抓 4.5–5 小時，日落 15:55 前要到。出門前看ドラとら（道東道有沒有限速或封閉）和北の道ナビ。下占冠 IC 後可在道の駅「自然体感しむかっぷ」休息、看路況再上國道 237" },
         { time: "13:30", kind: "eat",  text: "抵富良野，午餐在地咖哩歐姆蛋包飯", url: "https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E8%89%AF%E9%87%8E%20%E3%82%AA%E3%83%A0%E3%82%AB%E3%83%AC%E3%83%BC" },
         { time: "14:30", kind: "see",  text: "富良野市街散策（果醬園、起司工房可視時間安排）", url: "https://maps.google.com/?cid=15060094826285895377" },
         { time: "15:30", kind: "stay", text: "入住 Nozo Hotel", url: "https://maps.google.com/?cid=7805860625234729899" },
@@ -167,7 +168,7 @@ window.TRIP = {
       ]
     },
     {
-      n: 5, date: "12/04", weekday: "五", place: "美瑛", leg: "drive", sun: { rise: "06:35", set: "15:55" }, weather: [{ place: "美瑛", sky: "陰一時雪", hi: -2, lo: -6, pop: 60, conf: "B" }, { place: "白金青池", sky: "陰，傍晚小雪", hi: -5, lo: -8, pop: 60, conf: "B" }],
+      n: 5, date: "12/04", weekday: "五", place: "美瑛", leg: "drive", sun: { rise: "06:35", set: "15:55" }, weather: [{ place: "美瑛", sky: "陰時雪", hi: -3, lo: -8, pop: 60 }, { place: "白金青池", sky: "午後小雪，傍晚陰", hi: -5, lo: -8, pop: 60 }],
       title: "美瑛白天雪原，入夜連拍兩處點燈",
       transport: "自駕。富良野 → 美瑛市街 35 公里，美瑛 → 白金（青池）20 公里，看完點燈 17:20 上車、天黑後開 45 公里回富良野（全程唯一夜駕，風險在道道 966 前 20 公里）",
       items: [
@@ -193,7 +194,7 @@ window.TRIP = {
       ]
     },
     {
-      n: 6, date: "12/05", weekday: "六", place: "TOMAMU→札幌", leg: "drive", sun: { rise: "06:45", set: "16:00" }, weather: [{ place: "占冠", sky: "陰一時雪・上午風弱", hi: -1, lo: -8, pop: 60, conf: "B" }, { place: "支笏湖", sky: "陰一時雪或雨", hi: 3, lo: -3, pop: 60, conf: "B" }, { place: "札幌", sky: "陰一時雪或雨", hi: 5, lo: -1, pop: 60, conf: "B" }],
+      n: 6, date: "12/05", weekday: "六", place: "TOMAMU→札幌", leg: "drive", sun: { rise: "06:45", set: "16:00" }, weather: [{ place: "占冠", sky: "陰一時雪・風弱", hi: -1, lo: -10, pop: 60, conf: "B" }, { place: "支笏湖", sky: "陰一時雪或雨", hi: 2, lo: -3, pop: 60, conf: "B" }, { place: "札幌", sky: "陰一時雪或雨", hi: 3, lo: -1, pop: 60, conf: "B" }],
       title: "霧冰露台 → 支笏湖 → 札幌還車",
       transport: "自駕南線約 250 公里：富良野 → 星野 TOMAMU 霧冰露台 → 道東道 → 千歲 → 支笏湖 → 札幌，15:25 由緣門口卸行李、15:40 ORIX 札幌駅前店還車。全程白天",
       items: [
@@ -232,7 +233,7 @@ window.TRIP = {
       ]
     },
     {
-      n: 7, date: "12/06", weekday: "日", place: "小樽", leg: "rail", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "小樽", sky: "陰", hi: 4, lo: -5, pop: 40, conf: "B" }],
+      n: 7, date: "12/06", weekday: "日", place: "小樽", leg: "rail", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "小樽", sky: "陰", hi: 3, lo: -4, pop: 40, conf: "B" }],
       title: "小樽一日：三角市場、cafe BAAL、堺町通、運河瓦斯燈 → 札幌站採購 → 聖誕市集晚餐",
       transport: "JR 快速 Airport 小樽行約 35 分、¥800，只有標示「小樽」的班次才會到。小樽市內全程步行",
       items: [
@@ -262,7 +263,7 @@ window.TRIP = {
       ]
     },
     {
-      n: 8, date: "12/07", weekday: "一", place: "札幌", leg: "city", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "札幌", sky: "陰一時雪", hi: 2, lo: -1, pop: 50, conf: "C" }],
+      n: 8, date: "12/07", weekday: "一", place: "札幌", leg: "city", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "札幌", sky: "陰", hi: 3, lo: -1, pop: 40, conf: "C" }],
       title: "D WORKS 早餐 → 北海道神宮買梅酒 → 白色戀人 → 奧芝湯咖哩 → むらかみ海膽丼 → 白色燈樹節",
       transport: "早上走路到薄野吃早餐，之後地下鐵東西線一條線：円山公園 → 宮の沢，回程轉南北線到さっぽろ站，全程 IC 卡刷",
       items: [
@@ -295,7 +296,7 @@ window.TRIP = {
       ]
     },
     {
-      n: 9, date: "12/08", weekday: "二", place: "返家", leg: "rail", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "札幌", sky: "陰一時雪", hi: 2, lo: -1, pop: 50, conf: "C" }, { place: "千歲", sky: "雪", hi: 1, lo: -5, pop: 50 }],
+      n: 9, date: "12/08", weekday: "二", place: "返家", leg: "rail", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "札幌", sky: "陰一時雪或雨", hi: 2, lo: -2, pop: 50, conf: "C" }, { place: "千歲", sky: "雪", hi: -1, lo: -6, pop: 50 }],
       title: "平安返家",
       transport: "計程車到札幌站，JR 快速 Airport 37 分到機場。札幌站 5・6 番線，每 12 分一班",
       items: [
