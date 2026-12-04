@@ -28,9 +28,9 @@ window.TRIP = {
   range: "2026/11/30（一）– 12/08（二）",
   mode: "Day 1 鐵路直達函館 → Day 3–6 自駕縱走 → Day 6–9 札幌定點鐵路遊",
   travelers: 2,
-  updated: "2026-12-03（第二十二次修訂：Day 5 午餐 11:00 じゅんぺい、晚餐 TSUNAGI つなぎ；Day 5–9 天氣更新到 12/3 17:00 預報）",
+  updated: "2026-12-04（第二十三次修訂：Day 6–9 天氣更新到 12/4 17:00 預報）",
   start: "2026-11-30", end: "2026-12-08",   // 倒數、標示「今天」用（ISO 日期）
-  weatherAsOf: "氣象廳預報（12/3 17:00 發布）＋Open-Meteo 模式（山區與逐時），12/3 晚間抓取",   // 顯示在每天天氣標籤後面；更新預報時一起改
+  weatherAsOf: "氣象廳預報（12/4 17:00 發布）＋Open-Meteo 模式（山區與逐時），12/4 晚間抓取",   // 顯示在每天天氣標籤後面；更新預報時一起改
   rate: { JPY: 0.21 },                      // 1 日圓換多少台幣，費用表換算用；出發前改成當時匯率
 
   days: [
@@ -196,7 +196,7 @@ window.TRIP = {
       ]
     },
     {
-      n: 6, date: "12/05", weekday: "六", place: "TOMAMU→札幌", leg: "drive", sun: { rise: "06:45", set: "16:00" }, weather: [{ place: "占冠", sky: "雪後陰", hi: -1, lo: -9, pop: 60 }, { place: "支笏湖", sky: "陰一時雪", hi: 2, lo: -4, pop: 50 }, { place: "札幌", sky: "雪後陰", hi: 2, lo: -2, pop: 60 }],
+      n: 6, date: "12/05", weekday: "六", place: "TOMAMU→札幌", leg: "drive", sun: { rise: "06:45", set: "16:00" }, weather: [{ place: "占冠", sky: "陰，上午零星雪・有霧", hi: -1, lo: -10, pop: 30 }, { place: "支笏湖", sky: "陰，無降水", hi: 1, lo: -2, pop: 10 }, { place: "札幌", sky: "陰，傍晚零星雪", hi: 1, lo: -3, pop: 10 }],
       title: "霧冰露台 → 支笏湖 → 札幌還車",
       transport: "自駕南線約 250 公里：富良野 → 星野 TOMAMU 霧冰露台 → 道東道 → 千歲 → 支笏湖 → 札幌，15:25 由緣門口卸行李、15:40 ORIX 札幌駅前店還車。全程白天",
       items: [
@@ -235,7 +235,7 @@ window.TRIP = {
       ]
     },
     {
-      n: 7, date: "12/06", weekday: "日", place: "小樽", leg: "rail", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "小樽", sky: "陰", hi: 3, lo: -4, pop: 30, conf: "A" }],
+      n: 7, date: "12/06", weekday: "日", place: "小樽", leg: "rail", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "小樽", sky: "陰時晴", hi: 4, lo: -2, pop: 20 }],
       title: "小樽一日：三角市場、cafe BAAL、堺町通、運河瓦斯燈 → 札幌站採購 → 聖誕市集晚餐",
       transport: "JR 快速 Airport 小樽行約 35 分、¥800，只有標示「小樽」的班次才會到。小樽市內全程步行",
       items: [
@@ -265,7 +265,7 @@ window.TRIP = {
       ]
     },
     {
-      n: 8, date: "12/07", weekday: "一", place: "札幌", leg: "city", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "札幌", sky: "陰", hi: 3, lo: -2, pop: 30, conf: "B" }],
+      n: 8, date: "12/07", weekday: "一", place: "札幌", leg: "city", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "札幌", sky: "陰", hi: 2, lo: -2, pop: 30, conf: "A" }],
       title: "D WORKS 早餐 → 北海道神宮買梅酒 → 白色戀人 → 奧芝湯咖哩 → むらかみ海膽丼 → 白色燈樹節",
       transport: "早上走路到薄野吃早餐，之後地下鐵東西線一條線：円山公園 → 宮の沢，回程轉南北線到さっぽろ站，全程 IC 卡刷",
       items: [
@@ -298,7 +298,7 @@ window.TRIP = {
       ]
     },
     {
-      n: 9, date: "12/08", weekday: "二", place: "返家", leg: "rail", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "札幌", sky: "陰一時雪或雨", hi: 1, lo: -2, pop: 60, conf: "B" }, { place: "千歲", sky: "陰一時雪", hi: -2, lo: -7, pop: 60 }],
+      n: 9, date: "12/08", weekday: "二", place: "返家", leg: "rail", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "札幌", sky: "陰一時雪", hi: 0, lo: -3, pop: 60, conf: "B" }, { place: "千歲", sky: "陰一時雪", hi: -2, lo: -6, pop: 60 }],
       title: "平安返家",
       transport: "計程車到札幌站，JR 快速 Airport 37 分到機場。札幌站 5・6 番線，每 12 分一班",
       items: [
