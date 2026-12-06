@@ -28,7 +28,7 @@ window.TRIP = {
   range: "2026/11/30（一）– 12/08（二）",
   mode: "Day 1 鐵路直達函館 → Day 3–6 自駕縱走 → Day 6–9 札幌定點鐵路遊",
   travelers: 2,
-  updated: "2026-12-06（第二十七次修訂：Day 7 大丸加 8 樓寶可夢中心，往大通改 19:15 出發）",
+  updated: "2026-12-06（第二十八次修訂：Day 9 去機場改搭機場巴士直達，不搭 JR）",
   start: "2026-11-30", end: "2026-12-08",   // 倒數、標示「今天」用（ISO 日期）
   weatherAsOf: "氣象廳預報（12/4 17:00 發布）＋Open-Meteo 模式（山區與逐時），12/4 晚間抓取",   // 顯示在每天天氣標籤後面；更新預報時一起改
   rate: { JPY: 0.21 },                      // 1 日圓換多少台幣，費用表換算用；出發前改成當時匯率
@@ -303,18 +303,20 @@ window.TRIP = {
     {
       n: 9, date: "12/08", weekday: "二", place: "返家", leg: "rail", sun: { rise: "06:45", set: "16:02" }, weather: [{ place: "札幌", sky: "陰一時雪", hi: 0, lo: -3, pop: 60, conf: "B" }, { place: "千歲", sky: "陰一時雪", hi: -2, lo: -6, pop: 60 }],
       title: "平安返家",
-      transport: "計程車到札幌站，JR 快速 Airport 37 分到機場。札幌站 5・6 番線，每 12 分一班",
+      transport: "機場巴士直達（新千歳空港連絡バス，中央巴士・北都交通）：札幌グランドホテル站上車，行李放車底行李艙，約 75–80 分到機場、¥1,500／人。三個大行李箱不用搬上下月台",
       items: [
         { time: "06:30", kind: "eat",  text: "由緣札幌早餐 6:30 開始，來得及吃完再走", url: "https://maps.google.com/?cid=8083143377834193961" },
-        { time: "07:45", kind: "move", mode: "taxi", from: "由緣札幌", to: "JR 札幌站 南口", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=43.0622098,141.3456683&destination=43.067222,141.3504044&travelmode=driving", via: "計程車", arr: "08:00", dur: "約 900 公尺、5 分、¥700 上下（走路 13 分，但有三個箱子）",
-          board: "退房時請櫃台叫車最省事。要省錢就拖行李走到大通站進チカホ，地下一路走到札幌站約 20 分，不踩雪",
-          alight: "札幌站南口進站，往 5・6 番線", url: "https://maps.google.com/?cid=14971752432789746432" },
-        { time: "08:30", kind: "move", mode: "rail", from: "札幌", to: "新千歲機場", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=43.0686606,141.3507553&destination=42.7876478,141.6811348&travelmode=transit", via: "JR 快速 Airport", arr: "09:07", dur: "37 分，每 12 分一班",
-          board: "札幌站 5・6 番線，離剪票口最近的那座月台，所有往機場的エアポート都從這裡發。拖行李想保證有位子就買 4 號車 U 席，加 ¥1,000",
-          alight: "新千歲機場站在 B1，出站上 2 樓是國內線出發大廳，再走航廈連絡通道到國際線 3 樓長榮櫃台，約 10 分",
-          fare: "¥1,230／人，IC 卡直接刷",
-          note: "想多睡半小時搭 08:42 前後那班也來得及，長榮櫃台 11:10 截止", url: "https://maps.google.com/?cid=13509866385236618813" },
-        { time: "09:10", kind: "move", text: "抵達機場掛行李。長榮櫃檯 11:10 截止", url: "https://maps.google.com/?cid=18327298513405534209" },
+        { time: "07:30", kind: "move", mode: "taxi", from: "由緣札幌", to: "機場巴士「札幌グランドホテル」站", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=43.0622098,141.3456683&destination=43.0633,141.3502&travelmode=driving", via: "計程車（或走路）", arr: "07:40", dur: "約 450 公尺、3 分、起跳價 ¥700 上下；走路 7–10 分",
+          board: "退房時請櫃台叫車，跟司機說「札幌グランドホテルの空港バス乗り場まで」。雪不大、路面好走的話，沿北 1 條通往東直走三個街口也可以",
+          alight: "站牌在札幌グランドホテル（北 1 條西 4 丁目）旁，找「新千歳空港連絡バス」的牌子，確認是「空港行き」那一側", url: "https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%9B%E3%83%86%E3%83%AB" },
+        { time: "07:50", kind: "move", mode: "bus", from: "札幌グランドホテル", to: "新千歲機場 國際線航廈", routeUrl: "https://www.google.com/maps/dir/?api=1&origin=43.0633,141.3502&destination=42.7876478,141.6811348&travelmode=driving", via: "新千歳空港連絡バス（中央巴士・北都交通共同運行）", arr: "09:15", dur: "表定約 75–80 分；早上尖峰加雪天抓 1 小時 45 分",
+          board: "不用訂位，來了就上。上車前把三個行李箱交給司機放車底行李艙。07:50 前後來的那班就搭，班次密、錯過等下一班",
+          alight: "上車時問司機「国際線ターミナルまで行きますか？」。有到就坐到國際線航廈下車，上 3 樓就是長榮櫃台；只到國內線就在國內線下車，走航廈連絡通道約 10 分",
+          fare: "¥1,500／人，下車時付，現金或 IC 卡（Suica／Kitaca）",
+          ticket: "不用預約。確切班次時間我沒能從官方時刻表確認（查到的資料互相矛盾），12/7 晚上去むらかみ吃飯時會經過這一帶，順路去站牌拍下時刻表，挑 07:40–08:00 之間的班次",
+          note: "最晚搭 08:20 前的班次（長榮櫃台 11:10 截止）。12/11 起這條線會改路線，12/8 還是舊時刻表", url: "https://maps.google.com/?cid=18327298513405534209", boardUrl: "https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%9B%E3%83%86%E3%83%AB" },
+        { time: "",      kind: "warn", text: "巴士走高速公路，12/8 預報陰一時雪。早上先看道央道有沒有封路或大塞車：封路的話巴士會改走一般道路、慢很多，這時改備案：計程車到札幌站南口（5 分、¥700 上下），搭 JR 快速 Airport（5・6 番線，37 分、¥1,230／人，每 12 分一班）" },
+        { time: "09:15", kind: "move", text: "抵達機場掛行李。長榮櫃檯 11:10 截止", url: "https://maps.google.com/?cid=18327298513405534209" },
         { time: "09:40", kind: "eat",  text: "機場限定伴手禮（網友推）：札幌農學校起司蛋糕、美瑛選果玉米麵包。玉米麵包數量有限常早早賣完，掛完行李先衝這兩樣再逛其他", url: "https://maps.google.com/?cid=13381761629834959010" },
         { time: "12:10", kind: "move", mode: "fly", from: "新千歲 CTS", to: "桃園 TPE", via: "長榮 BR165", arr: "16:05", dur: "3 小時 55 分", booked: true,
           board: "國際線航廈 3 樓出發。掛完行李先去機場限定伴手禮再過安檢，安檢抓 10:40 前", url: "https://maps.google.com/?cid=8933989931952817041" }
